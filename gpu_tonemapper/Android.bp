@@ -1,5 +1,6 @@
 cc_library_shared {
     name: "libgpu_tonemapper",
+    installable: false,
     defaults: ["qtidisplay_defaults"],
     sanitize: {
         integer_overflow: true,

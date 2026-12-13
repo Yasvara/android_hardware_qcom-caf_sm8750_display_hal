@@ -1,5 +1,6 @@
 cc_library_shared {
     name: "libqdutils",
+    installable: false,
     defaults: ["qtidisplay_defaults"],
     vendor: true,
     export_include_dirs: ["."],

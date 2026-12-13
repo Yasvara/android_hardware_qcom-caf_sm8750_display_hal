@@ -1,5 +1,6 @@
 cc_library_shared {
     name: "libqservice",
+    installable: false,
     defaults: ["qtidisplay_defaults"],
     vendor: true,
     shared_libs: ["libbinder"],
