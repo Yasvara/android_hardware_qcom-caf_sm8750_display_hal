@@ -79,6 +79,7 @@ cc_defaults {
 
 cc_binary {
     name: "vendor.qti.hardware.display.composer-service",
+    enabled: false,
     defaults: [
         "qtidisplay_defaults",
         "composer-service_defaults",
